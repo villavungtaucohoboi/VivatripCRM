@@ -7,6 +7,7 @@ Trang tĩnh, không cần cài đặt. Đưa cả thư mục `lan-hoang-gia` lê
 - **Chuyện hoa lan và cách giữ hoa:** hai khối `<template>` gần cuối `index.html`.
 - **Thay ảnh:** ghi đè file cùng tên trong `images/`.
 - **Đếm ngày tới Tết:** đang đặt mốc 6/2/2027, tìm `new Date(2027, 1, 6)` để đổi cho năm sau.
+- **Đổi sang tên miền riêng:** sửa hai địa chỉ ở thẻ `og:url` và `og:image` đầu `index.html`, để ảnh xem trước trên Zalo, Facebook vẫn hiện.
 
 ## Nguồn ảnh
 
