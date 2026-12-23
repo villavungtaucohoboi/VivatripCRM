@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lan Hoàng Gia</title>
+<meta name="claude:search" content="Website giới thiệu lan hồ điệp nghệ thuật cao cấp cho Tết của Lan Hoàng Gia. Người xem ngắm bốn tác phẩm, tra màu lan hợp mệnh theo năm sinh và soạn phiếu đặt lan riêng cho nhà mình. Nền tím lan đậm, cánh trắng, nhụy vàng, bốn bức ảnh dọc kiểu tranh tứ bình. Còn gọi là landing page hoa Tết, orchid showcase.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Lan hồ điệp nghệ thuật cho Tết Đinh Mùi 2027. Nghệ nhân dựng tay từng tác phẩm theo không gian, gam màu và mệnh của gia chủ.">
+<meta name="theme-color" content="#2b0f2a">
+<meta property="og:title" content="Lan Hoàng Gia, lan nghệ thuật cho Tết Đinh Mùi">
+<meta property="og:description" content="Mỗi gian nhà, một thế lan. Dựng tay theo không gian, gam màu và mệnh của gia chủ.">
+<meta property="og:image" content="images/chia-se.jpg">
+<link rel="icon" href="images/icon.png">
+<link rel="preload" as="font" type="font/woff2" href="fonts/viaoda-libre-vietnamese-400-normal.woff2" crossorigin>
+<style>
+@font-face{font-family:Viaoda;src:url(fonts/viaoda-libre-vietnamese-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:Viaoda;src:url(fonts/viaoda-libre-latin-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2122}
+@font-face{font-family:Vietnam;src:url(fonts/be-vietnam-pro-vietnamese-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:Vietnam;src:url(fonts/be-vietnam-pro-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2122}
+@font-face{font-family:Vietnam;src:url(fonts/be-vietnam-pro-vietnamese-600-normal.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:Vietnam;src:url(fonts/be-vietnam-pro-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2122}
+
+/* Màu lấy từ chính bông lan: tím thân, trắng cánh, vàng nhụy, hồng môi hoa */
+:root{color-scheme:light;--tim:#2b0f2a;--tim2:#41193f;--canh:#fcf8fb;--canh2:#f3e9f1;--nhuy:#f6bd3a;--moi:#a11a5c;--mo:#6d5169;--mo2:#d3bcd0;--ke:#e2d2df;--ke2:#5b3158;--d:Viaoda,'Noto Serif Display','Times New Roman',serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--canh);color:var(--tim);font:16px/1.65 Vietnam,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,dl,dd,ol,figure,fieldset{margin:0;padding:0;border:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(38px,5.2vw,64px)}
+h3{font-size:clamp(36px,4.4vw,56px)}
+p{text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--nhuy);outline-offset:3px}
+.in{width:min(1240px,100% - 40px);margin-inline:auto}
+.dark{background:var(--tim);color:var(--canh)}
+.sec{padding-block:clamp(64px,9vw,128px)}
+.lead{font-size:clamp(17px,1.4vw,19px);max-width:60ch}
+.dark .lead{color:#ecdfea}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border:0;border-radius:3px;background:var(--tim);color:var(--canh);font:600 16px/1.2 Vietnam,system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--moi)}
+.btn.y{background:var(--nhuy);color:var(--tim)}
+.btn.y:hover{background:#ffd675}
+.lk{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:6px;text-decoration-thickness:1px}
+.lk:hover{text-decoration-thickness:2px}
+
+/* Đầu trang */
+header{position:sticky;top:0;z-index:5;background:var(--tim);color:var(--canh)}
+header .in{display:flex;align-items:center;gap:28px;height:72px}
+.logo{font:400 28px/1 var(--d);text-decoration:none;margin-right:auto;white-space:nowrap}
+header nav{display:flex;gap:26px}
+header nav a{text-decoration:none;font-size:15px;line-height:44px;white-space:nowrap}
+header nav a:hover{color:var(--nhuy)}
+header .btn{min-height:44px;padding:8px 20px;font-size:15px;white-space:nowrap}
+
+/* Màn đầu: tranh tứ bình */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);height:clamp(560px,calc(100svh - 72px),860px);padding-left:max(20px,calc((100% - 1240px)/2))}
+.say{display:flex;flex-direction:column;justify-content:center;padding-block:32px 48px}
+h1{font-size:clamp(50px,6.5vw,96px);line-height:1.02}
+h1 span{display:block;white-space:nowrap}
+.say .lead{margin-top:26px;max-width:42ch}
+.act{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:32px}
+.tet{margin-top:clamp(28px,5vh,56px);color:var(--mo2);font-size:15px;display:flex;align-items:center;gap:14px}
+.tet b{flex:none;font:400 54px/1 var(--d);color:var(--nhuy)}
+.tubinh{display:flex;gap:6px;height:100%}
+.tubinh a{position:relative;flex:1 1 0;overflow:hidden;color:#fff;text-decoration:none;transition:flex-grow .7s cubic-bezier(.22,.8,.24,1)}
+.tubinh a.on{flex-grow:3.1}
+.tubinh img{width:100%;height:100%;object-fit:cover;object-position:var(--p,50%) 50%}
+.tubinh a::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(32,8,31,.74))}
+.tubinh span{position:absolute;z-index:1;transition:opacity .35s}
+.tubinh .v{left:50%;bottom:22px;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font:400 28px/1 var(--d);white-space:nowrap}
+.tubinh .h{left:24px;right:24px;bottom:22px;opacity:0;width:300px;max-width:calc(100% - 32px);font-size:15px;line-height:1.5}
+.tubinh .h b{display:block;font:400 44px/1.1 var(--d);margin-bottom:4px}
+.tubinh .on .v{opacity:0}.tubinh .on .h{opacity:1;transition-delay:.25s}
+.tubinh a:focus-visible{outline-offset:-5px}
+@media(prefers-reduced-motion:no-preference){
+.tubinh a{animation:tha 1.15s cubic-bezier(.3,.7,.2,1) backwards;animation-delay:calc(var(--i)*.13s)}
+@keyframes tha{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Tác phẩm */
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 64px;align-items:end;margin-bottom:clamp(36px,5vw,72px)}
+.ph{display:block;width:100%;padding:0;border:0;background:var(--canh2);cursor:zoom-in;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.025)}
+.work+.work,.pair{margin-top:clamp(72px,9vw,136px)}
+.work p,.pair p{margin-top:16px;max-width:58ch}
+.work .btn,.pair .btn{margin-top:26px}
+dl.f{margin-top:24px;border-top:1px solid var(--ke)}
+dl.f div{display:grid;grid-template-columns:108px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--ke);font-size:15px;line-height:1.5}
+dt{color:var(--mo)}
+.man{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,4vw,64px)}
+.man>.ph{height:100%;max-height:980px}
+.man .tx{display:flex;flex-direction:column}
+.man .tx .btn{align-self:start}
+.man .tx .ph{margin-top:40px;flex:1;min-height:320px}
+.ngu>.ph{aspect-ratio:16/10}
+.ngu .tx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,4fr);gap:28px clamp(24px,3.4vw,52px);margin-top:36px;align-items:start}
+.ngu dl.f{margin-top:8px}
+.ngu .tx .ph{aspect-ratio:4/3;margin-top:8px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(28px,4vw,64px)}
+.pair article{display:flex;flex-direction:column}
+.pair .ph{aspect-ratio:5/6;margin-bottom:30px}
+.pair .btn{align-self:start}
+.pair dl.f{margin-top:auto}
+.pair p{margin-bottom:24px}
+
+/* Nghệ nhân */
+.nghe .head{align-items:start}
+.nghe .head p+p{margin-top:16px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 20px}
+.steps img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.steps b{display:block;font:400 32px/1.15 var(--d);margin:20px 0 8px}
+.steps p{color:#e6d6e4;font-size:15.5px}
+
+/* Phong thủy */
+.pt{background:var(--canh2)}
+.vong{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,2vw,28px);position:relative;margin-bottom:clamp(32px,4vw,56px)}
+.vong::before{content:"";position:absolute;left:10%;right:10%;top:calc(min(9vw,74px));border-top:1px solid var(--mo)}
+.vong div{position:relative;text-align:center}
+.vong img{width:min(18vw,148px);aspect-ratio:1;object-fit:cover;border-radius:50%;margin-inline:auto;box-shadow:0 0 0 6px var(--canh2);transition:box-shadow .4s,opacity .4s}
+.vong b{display:block;font:400 clamp(23px,2.6vw,34px)/1.2 var(--d);margin-top:12px}
+.vong small{display:block;font-size:14px;line-height:1.4;color:var(--mo)}
+.vong .me img{box-shadow:0 0 0 6px var(--canh2),0 0 0 10px var(--moi)}
+.vong .me b{color:var(--moi)}
+.kq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:32px clamp(24px,4vw,56px);background:var(--canh);padding:clamp(22px,3.4vw,48px);align-items:start}
+.kq label,.fl{display:block;font-weight:600;margin-bottom:8px}
+select,input[type=text],input[type=tel],input[type=date],textarea{width:100%;min-height:52px;padding:12px 14px;border:1px solid #a98ca5;border-radius:3px;background:#fff;color:var(--tim);font:400 16px/1.4 Vietnam,system-ui,sans-serif}
+select{appearance:none;padding-right:42px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%232b0f2a' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 16px center}
+.menh{font:400 clamp(44px,5vw,68px)/1.05 var(--d);color:var(--moi);margin-top:22px}
+.kq h4{margin:0 0 4px;font-size:16px}
+.kq section+section{margin-top:20px}
+.goi img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.goi b{display:block;font:400 32px/1.1 var(--d);margin:14px 0 10px}
+.goi .btn{width:100%}
+.note{font-size:14px;color:var(--mo);margin-top:20px;max-width:78ch}
+
+/* Phiếu đặt */
+.dat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(32px,5vw,80px);align-items:start}
+form{display:grid;gap:34px}
+legend,.dark .fl{padding:0;font-weight:600;margin-bottom:12px;color:var(--canh)}
+.ops{display:flex;flex-wrap:wrap;gap:10px}
+.ops label{position:relative;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 18px;border:1px solid #805a7c;border-radius:3px;cursor:pointer;line-height:1.3;transition:background .2s,color .2s}
+.ops label:hover{border-color:var(--canh)}
+.ops input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ops label:has(:checked){background:var(--canh);color:var(--tim);border-color:var(--canh)}
+.ops label:has(:focus-visible){outline:3px solid var(--nhuy);outline-offset:2px}
+.ops.anh{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}
+.ops.anh label{flex-direction:column;padding:8px 8px 10px;gap:8px;text-align:center;font-size:15px}
+.ops.anh img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--nhuy);cursor:pointer}
+output{color:var(--nhuy)}
+.phieu{position:sticky;top:96px;background:var(--canh);color:var(--tim);padding:clamp(22px,2.6vw,36px)}
+.phieu h3{font-size:38px}
+.phieu dl.f{margin-top:18px}
+.phieu dl.f div{padding:9px 0}
+.phieu .btn{width:100%;margin-top:22px;background:var(--tim);color:var(--canh)}
+.phieu .btn:hover{background:var(--moi)}
+#bao{min-height:24px;margin-top:12px;font-size:15px;color:var(--moi);font-weight:600}
+
+/* Chăm lan */
+.cham{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,5vw,80px);align-items:center}
+.cham>img{width:100%;aspect-ratio:9/11;object-fit:cover}
+.cham dl{margin-top:32px;border-top:1px solid var(--ke)}
+.cham dl div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--ke)}
+.cham dt{font:400 28px/1.2 var(--d);color:var(--tim)}
+
+footer{padding-block:clamp(48px,6vw,84px)}
+footer .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,3fr) minmax(0,3fr);gap:36px 48px}
+footer .ten{font:400 clamp(44px,6vw,80px)/1 var(--d)}
+footer p{color:var(--mo2);margin-top:14px;max-width:44ch}
+footer ul{list-style:none;margin:0;padding:0}
+footer li a{display:inline-block;line-height:40px;text-decoration:none}
+footer li a:hover{color:var(--nhuy)}
+
+dialog{width:min(1200px,96vw);max-width:none;max-height:96vh;padding:0;border:0;background:none;color:#fff;margin:auto;overflow:hidden}
+dialog::backdrop{background:rgba(24,6,23,.94)}
+dialog img{margin:auto;max-height:calc(96vh - 76px);width:auto}
+dialog div{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+dialog b{font:400 28px/1 var(--d)}
+.tab{display:none}
+
+@media(max-width:1080px){.kq{grid-template-columns:repeat(2,minmax(0,1fr))}.goi{grid-column:1/-1;display:grid;grid-template-columns:140px minmax(0,1fr);gap:0 22px;align-items:center}.goi .btn{width:auto;justify-self:start}
+.ngu .tx{grid-template-columns:repeat(2,minmax(0,1fr))}.ngu .tx .ph{grid-column:1/-1;aspect-ratio:16/9}}
+@media(max-width:900px){
+.hero{display:flex;flex-direction:column;gap:24px;height:auto;padding:0}
+.say{display:contents}
+.say>*{margin-inline:20px}
+h1{order:1;padding-top:16px;font-size:clamp(46px,13vw,92px)}
+.tubinh{order:2;height:clamp(380px,58svh,560px);gap:4px}
+.say .lead{order:3;margin-top:0}.act{order:4;margin-top:0}.tet{order:5;margin-top:0;padding-bottom:36px}
+.tubinh .v{font-size:25px;bottom:16px}.tubinh .h{left:16px;bottom:16px}.tubinh .h b{font-size:36px}
+.head,.dat,.cham{grid-template-columns:minmax(0,1fr)}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.phieu{position:static}
+.cham>img{aspect-ratio:5/4;object-position:50% 40%}
+footer .in{grid-template-columns:repeat(2,minmax(0,1fr))}footer .in>:first-child{grid-column:1/-1}}
+@media(max-width:760px){
+header nav,header .btn{display:none}header .in{height:62px}.logo{font-size:26px}
+.man,.pair,.ngu .tx,.kq{grid-template-columns:minmax(0,1fr)}
+.man>.ph{aspect-ratio:3/4}.man .tx .ph{min-height:0;aspect-ratio:1.13}
+.ngu>.ph{aspect-ratio:4/3;width:calc(100% + 40px);margin-inline:-20px}
+.ngu .tx{gap:20px}
+footer{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+.tab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.25fr);position:fixed;inset:auto 0 0;z-index:6;background:var(--tim);color:var(--canh);border-top:1px solid var(--ke2);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tab a{display:grid;place-items:center;height:63px;font-size:14px;line-height:1.2;text-align:center;text-decoration:none;font-weight:600}
+.tab .y{background:var(--nhuy);color:var(--tim);font-size:15px}
+html{scroll-padding-top:74px}}
+@media(max-width:480px){
+.btn{width:100%}header .btn{width:auto}.goi{grid-template-columns:110px minmax(0,1fr)}.goi .btn{width:100%;padding-inline:14px}
+.act .lk{margin-inline:auto}.steps{gap:28px 12px}.steps b{font-size:27px}.steps p{font-size:15px}
+.two{grid-template-columns:minmax(0,1fr)}.ops.anh{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vong small{font-size:13px}.vong img{width:14.5vw}.vong::before{top:7.25vw}.cham dl div{grid-template-columns:minmax(0,1fr)}dl.f div{grid-template-columns:96px minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header><div class="in">
+  <a class="logo" href="#dau">Lan Hoàng Gia</a>
+  <nav aria-label="Các mục"><a href="#tac-pham">Tác phẩm</a><a href="#nghe-nhan">Nghệ nhân</a><a href="#phong-thuy">Hợp mệnh</a><a href="#cham-lan">Chăm lan</a></nav>
+  <a class="btn y" href="#dat-rieng">Đặt lan Tết</a>
+</div></header>
+
+<main id="dau">
+<div class="dark"><div class="hero">
+  <div class="say">
+    <h1><span>Mỗi gian nhà,</span> <span>một thế lan</span></h1>
+    <p class="lead">Lan hồ điệp nghệ thuật cho Tết Đinh Mùi 2027. Nghệ nhân dựng tay từng tác phẩm theo không gian, gam màu và mệnh của gia chủ.</p>
+    <div class="act"><a class="btn y" href="#dat-rieng">Đặt lan cho nhà mình</a><a class="lk" href="#tac-pham">Xem bốn tác phẩm</a></div>
+    <p class="tet" id="tet"><span>Mùng Một Tết Đinh Mùi rơi vào thứ Bảy, 6/2/2027</span></p>
+  </div>
+  <div class="tubinh" id="tubinh">
+    <a href="#man-duong" style="--i:0;--p:58%"><img src="images/man-duong.webp" srcset="images/man-duong-s.webp 760w,images/man-duong.webp 1440w" sizes="(max-width:900px) 460px,640px" alt="Lan hồ điệp trắng phủ kín tán trên bình gốm men xanh"><span class="v" aria-hidden="true">Mãn Đường</span><span class="h"><b>Mãn Đường</b>Bạch hồ điệp, bình gốm men xanh</span></a>
+    <a href="#tu-van" class="on" style="--i:1;--p:34%"><img src="images/tu-van.webp" srcset="images/tu-van-s.webp 760w,images/tu-van.webp 1157w" sizes="(max-width:900px) 460px,640px" alt="Lan hồ điệp tím xen trắng đổ thác trên thân gỗ lũa"><span class="v" aria-hidden="true">Tử Vân</span><span class="h"><b>Tử Vân</b>Tím xen trắng, đổ thác trên gỗ lũa</span></a>
+    <a href="#ngu-phuc" style="--i:2;--p:46%"><img src="images/ngu-phuc.webp" srcset="images/ngu-phuc-s.webp 760w,images/ngu-phuc.webp 1440w" sizes="(max-width:900px) 760px,1000px" alt="Năm khóm lan năm màu trên một thân gỗ lũa"><span class="v" aria-hidden="true">Ngũ Phúc</span><span class="h"><b>Ngũ Phúc</b>Năm sắc trên một thân lũa</span></a>
+    <a href="#luong-nghi" style="--i:3;--p:56%"><img src="images/luong-nghi.webp" srcset="images/luong-nghi-s.webp 760w,images/luong-nghi.webp 1440w" sizes="(max-width:900px) 460px,640px" alt="Lan hồ điệp nửa trắng nửa hồng tím trong bình gốm"><span class="v" aria-hidden="true">Lưỡng Nghi</span><span class="h"><b>Lưỡng Nghi</b>Nửa trắng, nửa hồng tím</span></a>
+  </div>
+</div></div>
+
+<section class="sec" id="tac-pham"><div class="in">
+  <div class="head"><h2>Bốn tác phẩm cho Tết Đinh Mùi</h2><p class="lead">Mỗi mẫu là một thế gốc. Khi đặt vào nhà anh chị, nghệ nhân chỉnh lại chiều cao, độ rủ và sắc hoa cho vừa chỗ đặt.</p></div>
+
+  <article class="work man" id="man-duong">
+    <button class="ph" type="button" data-z="images/man-duong.webp" data-t="Mãn Đường"><img loading="lazy" src="images/man-duong.webp" srcset="images/man-duong-s.webp 760w,images/man-duong.webp 1440w" sizes="(max-width:760px) 100vw,600px" alt="Mãn Đường: tán lan trắng lớn trên bình gốm, chân bình xếp cam vàng, hai bên là đôi kỳ lân gỗ"></button>
+    <div class="tx">
+      <h3>Mãn Đường</h3>
+      <p>Bạch hồ điệp phủ kín tán rồi rủ dài về một bên như mái thác. Bình gốm men xanh giữ trọng tâm ở dưới, cam vàng xếp quanh chân bình, đôi kỳ lân gỗ canh hai phía. Tên lấy từ câu “kim ngọc mãn đường”, vàng ngọc đầy nhà.</p>
+      <dl class="f"><div><dt>Hoa</dt><dd>Hồ điệp trắng, nhụy vàng</dd></div><div><dt>Cốt và bình</dt><dd>Gỗ lũa, bình gốm men xanh loang</dd></div><div><dt>Hợp mệnh</dt><dd>Kim, Thủy</dd></div><div><dt>Chỗ đặt</dt><dd>Sảnh lớn, trần cao</dd></div></dl>
+      <a class="btn" href="#dat-rieng" data-mau="Mãn Đường">Đặt theo mẫu này</a>
+      <button class="ph" type="button" data-z="images/man-duong-2.webp" data-t="Mãn Đường trên bục tròn"><img loading="lazy" src="images/man-duong-2.webp" srcset="images/man-duong-2-s.webp 760w,images/man-duong-2.webp 1334w" sizes="(max-width:760px) 100vw,600px" alt="Mãn Đường đặt trên bục đá tròn trong phòng khách buổi tối, một người ngồi ngắm hoa"></button>
+    </div>
+  </article>
+
+  <article class="work ngu" id="ngu-phuc">
+    <button class="ph" type="button" data-z="images/ngu-phuc.webp" data-t="Ngũ Phúc"><img loading="lazy" src="images/ngu-phuc.webp" srcset="images/ngu-phuc-s.webp 760w,images/ngu-phuc.webp 1440w" sizes="(max-width:1280px) 100vw,1240px" alt="Ngũ Phúc: năm khóm lan đỏ hồng, phấn hồng, trắng, vàng và tím xếp tầng trên thân gỗ lũa"></button>
+    <div class="tx">
+      <div><h3>Ngũ Phúc</h3>
+      <p>Năm khóm hoa năm sắc xếp tầng trên một thân lũa, khóm tím ở đỉnh, bốn khóm còn lại tỏa xuống hai bên. Ngũ phúc là phú, quý, thọ, khang, ninh, năm điều người Việt chúc nhau đầu năm.</p>
+      <a class="btn" href="#dat-rieng" data-mau="Ngũ Phúc">Đặt theo mẫu này</a></div>
+      <dl class="f"><div><dt>Hoa</dt><dd>Hồ điệp đỏ hồng, phấn hồng, trắng, vàng, tím</dd></div><div><dt>Cốt</dt><dd>Thân gỗ lũa nằm, bệ phẳng</dd></div><div><dt>Hợp mệnh</dt><dd>Thổ, và nhà nhiều thế hệ nhiều mệnh</dd></div><div><dt>Chỗ đặt</dt><dd>Phòng khách rộng, nhìn được từ ba phía</dd></div></dl>
+      <button class="ph" type="button" data-z="images/ngu-phuc-2.webp" data-t="Ngũ Phúc giữa hai tủ khảm"><img loading="lazy" src="images/ngu-phuc-2.webp" srcset="images/ngu-phuc-2-s.webp 760w,images/ngu-phuc-2.webp 1336w" sizes="(max-width:1080px) 100vw,400px" alt="Ngũ Phúc đặt giữa hai tủ gỗ khảm trưng gốm men lam"></button>
+    </div>
+  </article>
+
+  <div class="pair">
+    <article id="tu-van">
+      <button class="ph" type="button" data-z="images/tu-van.webp" data-t="Tử Vân"><img loading="lazy" src="images/tu-van.webp" srcset="images/tu-van-s.webp 760w,images/tu-van.webp 1157w" sizes="(max-width:760px) 100vw,600px" alt="Tử Vân: các dải lan tím và trắng đổ thác trên gỗ lũa, khay gỗ chạm đặt trên kỷ thấp"></button>
+      <h3>Tử Vân</h3>
+      <p>Hồ điệp tím xen trắng đổ thành từng dải, tán vươn lệch theo thân lũa chéo. Nền rêu và sen đá trải trên khay gỗ chạm, đặt trên kỷ thấp. Tử vân là mây tía, điềm lành trong tích xưa.</p>
+      <dl class="f"><div><dt>Hoa</dt><dd>Hồ điệp tím và trắng</dd></div><div><dt>Cốt và đế</dt><dd>Gỗ lũa, khay gỗ chạm</dd></div><div><dt>Hợp mệnh</dt><dd>Mộc, Hỏa</dd></div><div><dt>Chỗ đặt</dt><dd>Sảnh vào, cuối hành lang</dd></div></dl>
+      <a class="btn" href="#dat-rieng" data-mau="Tử Vân">Đặt theo mẫu này</a>
+    </article>
+    <article id="luong-nghi">
+      <button class="ph" type="button" data-z="images/luong-nghi.webp" data-t="Lưỡng Nghi"><img loading="lazy" src="images/luong-nghi.webp" srcset="images/luong-nghi-s.webp 760w,images/luong-nghi.webp 1440w" sizes="(max-width:760px) 100vw,600px" alt="Lưỡng Nghi: nửa tán lan trắng, nửa tán hồng tím trong bình gốm men xanh nâu trên kỷ gỗ cao" style="object-position:50% 38%"></button>
+      <h3>Lưỡng Nghi</h3>
+      <p>Nửa trắng, nửa hồng tím gặp nhau ngay giữa bình. Bông lớn, cành rủ thưa để thấy rõ từng cánh. Lưỡng nghi là cặp âm dương, hai nửa khác nhau mà cân.</p>
+      <dl class="f"><div><dt>Hoa</dt><dd>Hồ điệp trắng và hồng tím, bông lớn</dd></div><div><dt>Bình</dt><dd>Gốm men xanh nâu, kỷ gỗ cao</dd></div><div><dt>Hợp mệnh</dt><dd>Hỏa, Thổ</dd></div><div><dt>Chỗ đặt</dt><dd>Phòng khách, phòng làm việc</dd></div></dl>
+      <a class="btn" href="#dat-rieng" data-mau="Lưỡng Nghi">Đặt theo mẫu này</a>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec dark nghe" id="nghe-nhan"><div class="in">
+  <div class="head"><h2>Một tác phẩm lan bắt đầu từ khúc gỗ lũa</h2><div>
+    <p class="lead">Nghệ nhân của Lan Hoàng Gia chọn gỗ trước, chọn hoa sau. Vân gỗ xoắn về đâu, nhánh vươn hướng nào sẽ quyết định cành lan rủ dài bên trái hay bên phải.</p>
+    <p class="lead">Mỗi cành được đỡ và cố định bằng tay, xoay từng chút để mặt hoa cùng nhìn về phía người bước vào. Không có hai khúc lũa giống nhau, nên không có hai tác phẩm trùng nhau.</p></div></div>
+  <ol class="steps">
+    <li><img loading="lazy" src="images/nghe-lua.webp" alt="Nhánh gỗ lũa uốn lượn giữa rêu và lá ráy"><b>Chọn gỗ lũa</b><p>Lõi gỗ đã qua nắng mưa, còn lại phần cứng và dáng cong tự nhiên. Đây là bộ xương của cả tác phẩm.</p></li>
+    <li><img loading="lazy" src="images/nghe-canh.webp" alt="Cận cảnh cánh hồ điệp trắng nhụy vàng"><b>Tuyển cành hoa</b><p>Cành dài, bông đều, cánh dày. Đầu cành còn nụ để hoa nở tiếp sau khi về nhà.</p></li>
+    <li><img loading="lazy" src="images/nghe-the.webp" alt="Các dải lan trắng rủ dài như thác"><b>Lên thế</b><p>Cành xếp lớp từ trên xuống, dải dài dải ngắn xen nhau. Người dựng lùi ra xa, ngắm, rồi chỉnh lại nhiều lần.</p></li>
+    <li><img loading="lazy" src="images/nghe-nen.webp" alt="Sen đá và lá sọc phủ quanh miệng bình gốm"><b>Phủ nền</b><p>Rêu, sen đá, ráy gân trắng và lá sọc che kín chân cành, để hoa như mọc ra từ gỗ.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec pt" id="phong-thuy"><div class="in">
+  <div class="head"><h2>Chọn sắc lan theo mệnh gia chủ</h2><p class="lead">Năm hành nuôi nhau theo vòng: Mộc sinh Hỏa, Hỏa sinh Thổ, Thổ sinh Kim, Kim sinh Thủy, Thủy sinh Mộc. Màu hợp là màu của mệnh mình và màu của hành sinh ra mình.</p></div>
+  <div class="vong" id="vong">
+    <div data-m="Mộc"><img loading="lazy" src="images/chat-reu.webp" alt=""><b>Mộc</b><small>Lá, rêu xanh</small></div>
+    <div data-m="Hỏa"><img loading="lazy" src="images/sac-hong.webp" alt=""><b>Hỏa</b><small>Đỏ, hồng, tím</small></div>
+    <div data-m="Thổ"><img loading="lazy" src="images/sac-vang.webp" alt=""><b>Thổ</b><small>Vàng, nâu gỗ</small></div>
+    <div data-m="Kim"><img loading="lazy" src="images/sac-trang.webp" alt=""><b>Kim</b><small>Trắng</small></div>
+    <div data-m="Thủy"><img loading="lazy" src="images/chat-men.webp" alt=""><b>Thủy</b><small>Men xanh, đen</small></div>
+  </div>
+  <div class="kq">
+    <div><label for="nam">Năm sinh gia chủ (âm lịch)</label><select id="nam"></select>
+      <p class="menh" id="menh"></p><p id="nap"></p></div>
+    <div aria-live="polite"><section><h4>Màu nên chọn</h4><p id="hop"></p></section><section><h4>Màu nên tiết chế</h4><p id="ky"></p></section><section><h4>Cách phối trong tác phẩm</h4><p id="phoi"></p></section></div>
+    <div class="goi"><img id="gimg" src="images/ngu-phuc-s.webp" alt=""><div><b id="gten"></b><a class="btn" id="gdat" href="#dat-rieng">Đặt theo gợi ý này</a></div></div>
+  </div>
+  <p class="note">Sinh trước mùng Một Tết thì tính theo năm liền trước. Gợi ý dựa trên quan niệm ngũ hành nạp âm, dùng để tham khảo khi chọn màu.</p>
+</div></section>
+
+<section class="sec dark" id="dat-rieng"><div class="in">
+  <div class="head"><h2>Dựng riêng cho gian nhà của anh chị</h2><p class="lead">Chọn vài nét chính, phiếu đặt lan tự ghi lại. Gửi phiếu kèm một tấm ảnh chỗ định đặt, nghệ nhân sẽ tư vấn thế lan và báo giá.</p></div>
+  <div class="dat">
+  <form id="f">
+    <fieldset><legend>Lan sẽ đặt ở đâu?</legend><div class="ops">
+      <label><input type="radio" name="cho" id="cho-1" value="Sảnh nhà" checked>Sảnh nhà</label><label><input type="radio" name="cho" id="cho-2" value="Phòng khách">Phòng khách</label><label><input type="radio" name="cho" id="cho-3" value="Phòng làm việc">Phòng làm việc</label><label><input type="radio" name="cho" id="cho-4" value="Sảnh khách sạn, công ty">Sảnh khách sạn, công ty</label></div></fieldset>
+    <div><label class="fl" for="mau">Thế gốc</label><select id="mau"><option>Thiết kế mới hoàn toàn</option><option>Mãn Đường</option><option>Ngũ Phúc</option><option selected>Tử Vân</option><option>Lưỡng Nghi</option></select></div>
+    <fieldset><legend>Sắc hoa, chọn một hoặc nhiều</legend><div class="ops anh">
+      <label><input type="checkbox" name="sac" id="sac-1" value="trắng" checked><img src="images/sac-trang.webp" alt="" loading="lazy">Trắng</label><label><input type="checkbox" name="sac" id="sac-2" value="hồng tím"><img src="images/sac-hong.webp" alt="" loading="lazy">Hồng tím</label><label><input type="checkbox" name="sac" id="sac-3" value="tím" checked><img src="images/sac-tim.webp" alt="" loading="lazy">Tím</label><label><input type="checkbox" name="sac" id="sac-4" value="phấn hồng"><img src="images/sac-phan.webp" alt="" loading="lazy">Phấn hồng</label><label><input type="checkbox" name="sac" id="sac-5" value="đỏ hồng"><img src="images/sac-do.webp" alt="" loading="lazy">Đỏ hồng</label><label><input type="checkbox" name="sac" id="sac-6" value="vàng"><img src="images/sac-vang.webp" alt="" loading="lazy">Vàng</label></div></fieldset>
+    <fieldset><legend>Cốt và đế</legend><div class="ops anh">
+      <label><input type="radio" name="de" id="de-1" value="Thân gỗ lũa"><img src="images/chat-lua.webp" alt="" loading="lazy">Thân gỗ lũa</label><label><input type="radio" name="de" id="de-2" value="Bình gốm men"><img src="images/chat-men.webp" alt="" loading="lazy">Bình gốm men</label><label><input type="radio" name="de" id="de-3" value="Khay gỗ chạm" checked><img src="images/chat-cham.webp" alt="" loading="lazy">Khay gỗ chạm</label></div></fieldset>
+    <fieldset><legend>Số cành</legend><div class="ops">
+      <label><input type="radio" name="so" id="so-0" value="Nghệ nhân tư vấn" checked>Nghệ nhân tư vấn</label><label><input type="radio" name="so" id="so-1" value="68 cành, lộc phát">68, lộc phát</label><label><input type="radio" name="so" id="so-2" value="88 cành, song phát">88, song phát</label><label><input type="radio" name="so" id="so-3" value="99 cành, trường cửu">99, trường cửu</label><label><input type="radio" name="so" id="so-4" value="168 cành, nhất lộc phát">168, nhất lộc phát</label></div></fieldset>
+    <div><label class="fl" for="cao">Chiều cao tối đa cả đế: <output id="caoo" for="cao">2,2 m</output></label><input type="range" id="cao" min="100" max="350" step="10" value="220"></div>
+    <div class="two">
+      <div><label class="fl" for="ngay">Ngày muốn nhận lan</label><input type="date" id="ngay"></div>
+      <div><label class="fl" for="kv">Khu vực giao</label><input type="text" id="kv" placeholder="Quận, tỉnh thành" autocomplete="address-level2"></div>
+      <div><label class="fl" for="ten">Tên anh chị</label><input type="text" id="ten" autocomplete="name"></div>
+      <div><label class="fl" for="dt">Số điện thoại</label><input type="tel" id="dt" autocomplete="tel" inputmode="tel"></div>
+    </div>
+    <div><label class="fl" for="ghi">Điều muốn nhắn nghệ nhân</label><textarea id="ghi" rows="3" placeholder="Ví dụ: sảnh có gió từ cửa kính, muốn thấy hoa từ cầu thang"></textarea></div>
+  </form>
+  <aside class="phieu" aria-label="Phiếu đặt lan"><h3>Phiếu đặt lan</h3><dl class="f" id="pv"></dl><button class="btn" id="gui" type="button">Sao chép phiếu</button><p id="bao" role="status"></p></aside>
+  </div>
+</div></section>
+
+<section class="sec" id="cham-lan"><div class="in cham">
+  <img loading="lazy" src="images/cham-lan.webp" alt="Cành hồ điệp hồng tím, đầu cành còn nụ chưa nở">
+  <div><h2>Giữ hoa đẹp qua rằm tháng Giêng</h2>
+  <p class="lead" style="margin-top:18px">Trong phòng mát, hồ điệp thường giữ hoa từ một đến hai tháng. Bốn việc nhỏ dưới đây là đủ.</p>
+  <dl><div><dt>Ánh sáng</dt><dd>Đặt nơi sáng, tránh nắng chiếu thẳng. Nắng gắt làm cánh trắng ngả vàng và mỏng đi.</dd></div>
+  <div><dt>Nước</dt><dd>Tưới khi giá thể đã khô, khoảng năm đến bảy ngày một lần, rót vào gốc. Tránh để nước đọng trên cánh và nõn lá.</dd></div>
+  <div><dt>Gió và nhiệt</dt><dd>Giữ phòng khoảng 20 đến 28°C. Đừng để điều hòa hay quạt thổi thẳng vào hoa.</dd></div>
+  <div><dt>Nụ và hoa tàn</dt><dd>Nụ ở đầu cành nở sau cùng, hạn chế xê dịch để nụ khỏi rụng. Bông tàn thì ngắt nhẹ, các bông khác vẫn giữ.</dd></div></dl></div>
+</div></section>
+</main>
+
+<footer class="dark" id="lien-he"><div class="in">
+  <div><div class="ten">Lan Hoàng Gia</div><p>Lan hồ điệp nghệ thuật, dựng tay theo không gian và mệnh của gia chủ.</p></div>
+  <ul><li><a href="#tac-pham">Bốn tác phẩm</a></li><li><a href="#nghe-nhan">Nghệ nhân</a></li><li><a href="#phong-thuy">Chọn lan hợp mệnh</a></li><li><a href="#cham-lan">Chăm lan ngày Tết</a></li></ul>
+  <ul id="lh"><li><a href="#dat-rieng">Soạn phiếu đặt lan</a></li></ul>
+</div></footer>
+
+<nav class="tab" aria-label="Lối tắt"><a href="#tac-pham">Tác phẩm</a><a href="#nghe-nhan">Nghệ nhân</a><a href="#phong-thuy">Hợp mệnh</a><a class="y" href="#dat-rieng">Đặt lan Tết</a></nav>
+
+<dialog id="zoom" aria-label="Xem ảnh lớn"><div><b id="zt"></b><button class="btn y" id="zx" type="button" style="width:auto">Đóng</button></div><img id="zi" alt=""></dialog>
+
+<script>
+/* ===== THÔNG TIN LIÊN HỆ: điền vào giữa hai dấu nháy, để trống thì không hiện ===== */
+const LIEN_HE = {
+  dienThoai: '',   // ví dụ '0900 000 000'
+  zalo: '',        // số Zalo, ví dụ '0900000000'
+  facebook: '',    // địa chỉ đầy đủ, ví dụ 'https://facebook.com/tentrang'
+  diaChi: ''
+};
+{
+const $ = i => document.getElementById(i), so = s => s.replace(/\D/g, '');
+
+/* Tranh tứ bình: rê chuột hoặc chạm để mở một bức, bấm lần nữa để đi tới tác phẩm */
+const tb = [...document.querySelectorAll('#tubinh a')];
+const mo = a => tb.forEach(x => x.classList.toggle('on', x === a));
+let daMo = true;
+tb.forEach(a => {
+  a.addEventListener('pointerenter', e => e.pointerType === 'mouse' && mo(a));
+  a.addEventListener('pointerdown', () => { daMo = a.classList.contains('on'); });
+  a.addEventListener('focus', () => mo(a));
+  a.addEventListener('click', e => { if (!daMo) { e.preventDefault(); mo(a); } daMo = true; });
+});
+
+/* Đếm ngày tới Tết */
+{
+  const n = new Date(), conLai = Math.round((new Date(2027, 1, 6) - new Date(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5);
+  if (conLai > 0) { const b = document.createElement('b'); b.textContent = conLai; $('tet').firstElementChild.textContent = 'ngày nữa đến mùng Một Tết Đinh Mùi, thứ Bảy 6/2/2027'; $('tet').prepend(b); }
+}
+
+/* Ngũ hành nạp âm: 30 cặp năm, bắt đầu từ Giáp Tý 1984 */
+const NAP = 'Hải Trung Kim|Lư Trung Hỏa|Đại Lâm Mộc|Lộ Bàng Thổ|Kiếm Phong Kim|Sơn Đầu Hỏa|Giản Hạ Thủy|Thành Đầu Thổ|Bạch Lạp Kim|Dương Liễu Mộc|Tuyền Trung Thủy|Ốc Thượng Thổ|Tích Lịch Hỏa|Tùng Bách Mộc|Trường Lưu Thủy|Sa Trung Kim|Sơn Hạ Hỏa|Bình Địa Mộc|Bích Thượng Thổ|Kim Bạch Kim|Phú Đăng Hỏa|Thiên Hà Thủy|Đại Trạch Thổ|Thoa Xuyến Kim|Tang Đố Mộc|Đại Khê Thủy|Sa Trung Thổ|Thiên Thượng Hỏa|Thạch Lựu Mộc|Đại Hải Thủy'.split('|');
+const CAN = 'Giáp Ất Bính Đinh Mậu Kỷ Canh Tân Nhâm Quý'.split(' '), CHI = 'Tý Sửu Dần Mão Thìn Tỵ Ngọ Mùi Thân Dậu Tuất Hợi'.split(' ');
+const MENH = {
+  Kim: { hop: 'Trắng là màu bản mệnh. Vàng thuộc Thổ, Thổ sinh Kim.', ky: 'Đỏ, hồng và tím thuộc Hỏa, Hỏa khắc Kim.', phoi: 'Hoa trắng nhụy vàng làm chủ, thêm vài điểm vàng ở chân bình như cam, quýt.', mau: 'Mãn Đường', anh: 'man-duong' },
+  Mộc: { hop: 'Xanh lá và xanh rêu là màu bản mệnh. Men xanh sẫm thuộc Thủy, Thủy sinh Mộc.', ky: 'Trắng thuộc Kim, Kim khắc Mộc.', phoi: 'Để rêu, lá và gỗ lũa chiếm phần lớn, hoa tím làm điểm nhấn, bớt cành trắng.', mau: 'Tử Vân', anh: 'tu-van' },
+  Thủy: { hop: 'Xanh sẫm và đen là màu bản mệnh. Trắng thuộc Kim, Kim sinh Thủy.', ky: 'Vàng và nâu thuộc Thổ, Thổ khắc Thủy.', phoi: 'Hoa trắng thuần trên bình gốm men xanh sẫm, tán rủ dài như dòng nước.', mau: 'Mãn Đường', anh: 'man-duong' },
+  Hỏa: { hop: 'Đỏ, hồng và tím là màu bản mệnh. Xanh lá thuộc Mộc, Mộc sinh Hỏa.', ky: 'Xanh dương và đen thuộc Thủy, Thủy khắc Hỏa.', phoi: 'Hồng tím làm chủ, nền lá xanh dày, chọn đế gỗ thay cho bình men xanh.', mau: 'Lưỡng Nghi', anh: 'luong-nghi' },
+  Thổ: { hop: 'Vàng và nâu là màu bản mệnh. Đỏ, hồng, tím thuộc Hỏa, Hỏa sinh Thổ.', ky: 'Xanh lá đậm và dày thuộc Mộc, Mộc khắc Thổ.', phoi: 'Khóm vàng đặt ở vị trí dễ thấy, bên cạnh là đỏ hồng và tím, nền lá giữ mỏng.', mau: 'Ngũ Phúc', anh: 'ngu-phuc' }
+};
+const nam = $('nam');
+nam.innerHTML = Array.from({ length: 76 }, (_, i) => 2010 - i).map(y => `<option value="${y}"${y === 1976 ? ' selected' : ''}>${y}, ${CAN[(y + 6) % 10]} ${CHI[(y + 8) % 12]}</option>`).join('');
+let doiNam = false;
+const tinh = () => { const y = +nam.value, na = NAP[Math.floor(((y - 1984) % 60 + 60) % 60 / 2)]; return { na, m: na.split(' ').pop(), cc: CAN[(y + 6) % 10] + ' ' + CHI[(y + 8) % 12] }; };
+const veMenh = () => {
+  const { na, m, cc } = tinh(), d = MENH[m];
+  $('menh').textContent = 'Mệnh ' + m; $('nap').textContent = `Tuổi ${cc}, ${na}`;
+  $('hop').textContent = d.hop; $('ky').textContent = d.ky; $('phoi').textContent = d.phoi;
+  $('gten').textContent = d.mau; $('gimg').src = `images/${d.anh}-s.webp`; $('gimg').alt = 'Tác phẩm gợi ý: ' + d.mau; $('gdat').dataset.mau = d.mau;
+  document.querySelectorAll('#vong div').forEach(x => x.classList.toggle('me', x.dataset.m === m));
+};
+nam.addEventListener('input', () => { doiNam = true; veMenh(); vePhieu(); });
+
+/* Phiếu đặt lan */
+const f = $('f'), chon = n => [...f.querySelectorAll(`[name=${n}]:checked`)].map(x => x.value).join(', ');
+const DE = { 'Mãn Đường': 'Bình gốm men', 'Ngũ Phúc': 'Thân gỗ lũa', 'Tử Vân': 'Khay gỗ chạm', 'Lưỡng Nghi': 'Bình gốm men' };
+const SAC = { 'Mãn Đường': ['trắng'], 'Ngũ Phúc': ['trắng', 'tím', 'phấn hồng', 'đỏ hồng', 'vàng'], 'Tử Vân': ['trắng', 'tím'], 'Lưỡng Nghi': ['trắng', 'hồng tím'] };
+const datMau = t => { $('mau').value = t; if (!SAC[t]) return; f.querySelectorAll('[name=sac]').forEach(x => { x.checked = SAC[t].includes(x.value); }); f.querySelectorAll('[name=de]').forEach(x => { x.checked = x.value === DE[t]; }); };
+const dong = () => {
+  const { m, cc } = tinh(), g = $('ngay').value;
+  return [['Chỗ đặt', chon('cho')], ['Thế gốc', $('mau').value], ['Sắc hoa', chon('sac') || 'Nghệ nhân tư vấn'], ['Cốt và đế', chon('de')], ['Số cành', chon('so')], ['Cao tối đa', $('caoo').value],
+    ['Gia chủ', doiNam ? `${cc} ${nam.value}, mệnh ${m}` : ''], ['Ngày nhận', g && g.split('-').reverse().join('/')], ['Khu vực', $('kv').value.trim()], ['Tên', $('ten').value.trim()], ['Điện thoại', $('dt').value.trim()], ['Lời nhắn', $('ghi').value.trim()]].filter(x => x[1]);
+};
+const vePhieu = () => {
+  $('caoo').value = ($('cao').value / 100).toFixed(1).replace('.', ',') + ' m';
+  $('pv').replaceChildren(...dong().map(([a, b]) => { const d = document.createElement('div'), t = document.createElement('dt'), v = document.createElement('dd'); t.textContent = a; v.textContent = b; v.style.overflowWrap = 'anywhere'; d.append(t, v); return d; }));
+  $('bao').textContent = '';
+};
+$('mau').addEventListener('change', e => { if (e.isTrusted) { datMau($('mau').value); vePhieu(); } });
+f.addEventListener('input', vePhieu); f.addEventListener('submit', e => e.preventDefault());
+document.addEventListener('click', e => { const a = e.target.closest('[data-mau]'); if (a) { if (a.id === 'gdat') doiNam = true; datMau(a.dataset.mau); vePhieu(); } });
+{ const n = new Date(), p = x => String(x).padStart(2, '0'); $('ngay').min = `${n.getFullYear()}-${p(n.getMonth() + 1)}-${p(n.getDate())}`; }
+
+const zalo = so(LIEN_HE.zalo);
+if (zalo) { const a = document.createElement('a'); a.className = 'btn'; a.id = 'gui'; a.href = 'https://zalo.me/' + zalo; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Sao chép phiếu và mở Zalo'; $('gui').replaceWith(a); }
+$('gui').addEventListener('click', async () => {
+  const chu = 'PHIẾU ĐẶT LAN HOÀNG GIA\n' + dong().map(x => x.join(': ')).join('\n');
+  try { await navigator.clipboard.writeText(chu); $('bao').textContent = zalo ? 'Đã sao chép. Dán phiếu vào khung chat Zalo rồi gửi.' : 'Đã sao chép. Dán phiếu vào tin nhắn cho Lan Hoàng Gia.'; }
+  catch { $('bao').textContent = 'Máy không cho sao chép tự động. Anh chị chụp màn hình phiếu này để gửi.'; }
+});
+
+/* Liên hệ ở chân trang */
+[[LIEN_HE.dienThoai, 'tel:' + so(LIEN_HE.dienThoai), 'Gọi ' + LIEN_HE.dienThoai], [zalo, 'https://zalo.me/' + zalo, 'Zalo ' + LIEN_HE.zalo], [LIEN_HE.facebook, LIEN_HE.facebook, 'Facebook'], [LIEN_HE.diaChi, '', LIEN_HE.diaChi]].filter(x => x[0]).forEach(([, h, t]) => {
+  const li = document.createElement('li'), a = document.createElement(h ? 'a' : 'span'); if (h) a.href = h; a.textContent = t; li.append(a); $('lh').append(li);
+});
+
+/* Xem ảnh lớn */
+const z = $('zoom');
+document.querySelectorAll('[data-z]').forEach(b => b.addEventListener('click', () => { $('zi').src = b.dataset.z; $('zi').alt = b.firstElementChild.alt; $('zt').textContent = b.dataset.t; z.showModal(); }));
+$('zx').addEventListener('click', () => z.close());
+z.addEventListener('click', e => { if (e.target === z) z.close(); });
+
+veMenh(); vePhieu();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
